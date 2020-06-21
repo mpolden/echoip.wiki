@@ -21,4 +21,4 @@ you just need to run you can replace the **example.com** to your own domain or s
 
 Just creating this page so I can contribute in a meaningful way to the good work done by [@mpolden](https://github.com/mpolden) and other good hearts who contributed to this project.
 
-If you find Something not right contact me don't open a issue. 
+If you find Something not right contact me @simonindia don't open a issue. 
